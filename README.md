@@ -1,52 +1,45 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
+# Gustavo Rocha Maia
 
-## 👨🏻‍💻 Hey, World!
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=Hey,+my+name+is+Gustavo+Rocha.;I'm+21+years+old.;I'm+from+Sorocaba-SP.;I'm+a+Front-end+and+Mobile+student.;Be+welcome!)](https://git.io/typing-svg)
+**Systems Analyst | Full Stack, ERP (SAP & TOTVS) & Applied AI**  
+Sorocaba, SP, Brazil
 
-## 🍎 Think Different!
-<div style="display: inline_block" align="justify">
-"Here’s to the crazy ones, the misfits, the rebels, the troublemakers, the round pegs in the square hole. The ones who see things differently, they’re not fond of rules, you can quote them, disagree with them, glorify or vilify them, but the only thing you can’t do is ignore them because they change things. They push the human race forward, and while some may see them as the crazy ones, we see genius, because the ones who are crazy enough to think that they can change the world, are the ones who do." - Apple, 1997.
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-mynameisgustavo.github.io-111827?style=flat&logo=vercel&logoColor=white)](https://mynameisgustavo.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gustavorochamaia-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavorochamaia/)
+[![YouTube](https://img.shields.io/badge/YouTube-@GustavoRochaMaia-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@GustavoRochaMaia)
+[![Email](https://img.shields.io/badge/Email-Contact-4B5563?style=flat&logo=gmail&logoColor=white)](mailto:gustavo.professional.contact@gmail.com)
 
-## 🚀 Statistics:
-<div style="display: inline_block" align="center">
- <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MyNameIsGustavo&show_icons=true&theme=tokyonight"/> 
- <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MyNameIsGustavo&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+---
 
-## 👾 Front-end:
-<div style="display: inline_block" align="center">
- <img align="center" alt="Bootstrap" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
- 
- <a href="https://github.com/MyNameIsGustavo?tab=repositories&q=&type=public&language=javascript&sort=">
-  <img align="center" alt="JavaScript" height="50" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"/>
- </a>
- 
- <img align="center" alt="TypeScript" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
- 
- <a  href="https://github.com/MyNameIsGustavo?tab=repositories&q=&type=public&language=javascript&sort=">
-  <img align="center" alt="ReactJS" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
- </a>
-</div>
+### About
 
-## 🧭 Back-end:
-<div style="display: inline_block" align="center">
- 
- <img align="center" alt="NodeJS" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"/>
- 
- <a href="https://github.com/MyNameIsGustavo?tab=repositories&q=&type=public&language=c&sort=">
-    <img align="center" alt="C" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"/>
- </a>
- <a href="https://github.com/MyNameIsGustavo/PLSQL">
-   <img align="center" alt="Oracle SQL" height="47" width="70" src="https://user-images.githubusercontent.com/87160095/199339101-f632e940-ba2a-482b-8ddb-0de21785d7b1.svg"/>
- </a>
-</div>
+Systems Analyst focused on enterprise software, Full Stack engineering, ERP ecosystems (**SAP** and **TOTVS**), and **Applied AI**. Currently working with **ERP SAP** at **Uppertools**, building on hands-on experience modernizing corporate operations, integrating ERP platforms, and applying LLMs, RAG, and AI agents to real business workflows.
 
-## ⚙ Others:
-<div style="display: inline_block" align="center">
- <img align="center" alt="Firebase" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"/>
- <img align="center" alt="Git" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
- <img align="center" alt="Figma" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"/>
-</div>
-        
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+---
+
+### Core Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **ERP & Enterprise** | SAP, TOTVS (Protheus, Logix, RM Labore, Smart View), ADVPL, Ploomes CRM |
+| **Back-end & Full Stack** | TypeScript, JavaScript, Node.js, NestJS, Java, Spring Boot, Python, React, React Native, Expo |
+| **Applied AI** | LLMs, RAG, Tool Calling, AI Agents, Ollama, Machine Learning |
+| **Data** | Microsoft SQL Server, Oracle, MySQL, Data Migration & Integration |
+| **Cloud & DevOps** | AWS (EC2, S3, RDS, Lambda), Docker, Git, GitHub Actions (CI/CD), Microservices, Hexagonal Architecture |
+
+---
+
+### Highlights
+
+- **Applied AI for Enterprise ERP:** Built a local LLM (`Ollama`) tool-calling application to translate natural-language questions into ERP database views, alongside a RAG-based assistant for internal IT procedures.
+- **Full Stack & ERP Integrations:** Engineered an end-to-end inventory, load assembly, and shipping web platform integrated with TOTVS Protheus (`ADVPL`, `React`, `TypeScript`, `Node.js`, `SQL Server`) and executed Oracle-to-SQL Server migrations.
+- **Graduate AI Research (UNICAMP):** Co-developed *When Documents Lie*, investigating knowledge poisoning in legal RAG systems and designing a forensic auditor to detect compromised outputs.
+
+---
+
+### Education & Certification
+
+- **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
+- **Special Graduate Student, Institute of Computing** — UNICAMP *(Topics in Machine Learning, MO436A)*
+- **International Extension in Artificial Intelligence** — Instituto Politécnico do Porto (ISEP), Portugal
+- **Postgraduate Degree in Full Stack Development** — FIAP
+- **Degree in Systems Analysis and Development** — FATEC Sorocaba
