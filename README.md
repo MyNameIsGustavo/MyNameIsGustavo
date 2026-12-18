@@ -45,16 +45,7 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
 
 ### ERP & Applied AI
 <div align="center">
-  <img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP" />
-  <img src="https://img.shields.io/badge/TOTVS_Protheus-0089A7?style=for-the-badge&logoColor=white" alt="TOTVS Protheus" />
-  <img src="https://img.shields.io/badge/ADVPL-1E293B?style=for-the-badge&logoColor=00bfbf" alt="ADVPL" />
-  <img src="https://img.shields.io/badge/TOTVS_Logix_%26_RM-006B8F?style=for-the-badge&logoColor=white" alt="TOTVS Logix and RM" />
-  <br/>
-  <img src="https://img.shields.io/badge/LLMs_%26_RAG-0F172A?style=for-the-badge&logo=openai&logoColor=00bfbf" alt="LLMs and RAG" />
-  <img src="https://img.shields.io/badge/AI_Agents_%26_Tool_Calling-1E293B?style=for-the-badge&logoColor=00bfbf" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Machine_Learning-334155?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/React_Native_%26_Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="React Native and Expo" />
+  <img src="./assets/erp-ai.svg" alt="Enterprise ERP and Applied AI" />
 </div>
 
 ## Highlights

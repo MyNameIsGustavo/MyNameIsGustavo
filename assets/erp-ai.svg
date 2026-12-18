@@ -1,0 +1,95 @@
+<svg width="820" height="168" viewBox="0 0 820 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00bfbf"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #00bfbf; letter-spacing: 0.4px; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #7982a9; }
+      .pill-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #e2e8f0; }
+    </style>
+  </defs>
+
+  <!-- Left Card: Enterprise ERP -->
+  <rect x="0.5" y="0.5" width="398" height="167" rx="12" fill="#1a1b27" stroke="#292e42"/>
+  <rect x="20" y="20" width="36" height="3" rx="1.5" fill="url(#accentLine)"/>
+  <text x="20" y="42" class="title">Enterprise ERP</text>
+  <text x="136" y="42" class="sub">Corporate &amp; Integrations</text>
+
+  <!-- Row 1 ERP pills -->
+  <g transform="translate(20, 62)">
+    <rect width="74" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+    <circle cx="18" cy="16" r="4" fill="#0FAAFF"/>
+    <text x="30" y="20.5" class="pill-text">SAP</text>
+
+    <g transform="translate(84, 0)">
+      <rect width="146" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+      <circle cx="18" cy="16" r="4" fill="#00bfbf"/>
+      <text x="30" y="20.5" class="pill-text">TOTVS Protheus</text>
+    </g>
+
+    <g transform="translate(240, 0)">
+      <rect width="88" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+      <circle cx="18" cy="16" r="4" fill="#7aa2f7"/>
+      <text x="30" y="20.5" class="pill-text">ADVPL</text>
+    </g>
+  </g>
+
+  <!-- Row 2 ERP pills -->
+  <g transform="translate(20, 106)">
+    <rect width="154" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+    <circle cx="18" cy="16" r="4" fill="#38bdf8"/>
+    <text x="30" y="20.5" class="pill-text">TOTVS Logix &amp; RM</text>
+
+    <g transform="translate(164, 0)">
+      <rect width="128" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+      <circle cx="18" cy="16" r="4" fill="#bb9af7"/>
+      <text x="30" y="20.5" class="pill-text">Ploomes CRM</text>
+    </g>
+  </g>
+
+  <!-- Right Card: Applied AI & Mobile -->
+  <rect x="421.5" y="0.5" width="398" height="167" rx="12" fill="#1a1b27" stroke="#292e42"/>
+  <rect x="441" y="20" width="36" height="3" rx="1.5" fill="url(#accentLine)"/>
+  <text x="441" y="42" class="title">Applied AI &amp; Mobile</text>
+  <text x="585" y="42" class="sub">LLMs, Agents &amp; Apps</text>
+
+  <!-- Row 1 AI pills -->
+  <g transform="translate(441, 62)">
+    <rect width="118" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+    <circle cx="18" cy="16" r="4" fill="#00bfbf"/>
+    <text x="30" y="20.5" class="pill-text">LLMs &amp; RAG</text>
+
+    <g transform="translate(128, 0)">
+      <rect width="106" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+      <circle cx="18" cy="16" r="4" fill="#bb9af7"/>
+      <text x="30" y="20.5" class="pill-text">AI Agents</text>
+    </g>
+
+    <g transform="translate(244, 0)">
+      <rect width="114" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+      <circle cx="18" cy="16" r="4" fill="#7aa2f7"/>
+      <text x="30" y="20.5" class="pill-text">Tool Calling</text>
+    </g>
+  </g>
+
+  <!-- Row 2 AI pills -->
+  <g transform="translate(441, 106)">
+    <rect width="84" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+    <circle cx="18" cy="16" r="4" fill="#e2e8f0"/>
+    <text x="30" y="20.5" class="pill-text">Ollama</text>
+
+    <g transform="translate(94, 0)">
+      <rect width="144" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+      <circle cx="18" cy="16" r="4" fill="#f59e0b"/>
+      <text x="30" y="20.5" class="pill-text">Machine Learning</text>
+    </g>
+
+    <g transform="translate(248, 0)">
+      <rect width="112" height="32" rx="16" fill="#242938" stroke="#333b56"/>
+      <circle cx="18" cy="16" r="4" fill="#38bdf8"/>
+      <text x="30" y="20.5" class="pill-text">React Native</text>
+    </g>
+  </g>
+</svg>
