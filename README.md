@@ -57,10 +57,12 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
 - **Full Stack & ERP Integrations:** Engineered an end-to-end inventory, load assembly, and shipping platform integrated with TOTVS Protheus (`ADVPL`, `React`, `TypeScript`, `Node.js`, `SQL Server`) and led Oracle-to-SQL Server migrations.
 - **Graduate AI Research (UNICAMP):** Co-developed *When Documents Lie*, studying knowledge poisoning in legal RAG systems and building a forensic auditor to detect compromised responses.
 
-## Education & Certification
+## Education & Certifications
 
 <div align="left">
   <img src="./assets/badge-aws.svg" alt="AWS Certified Cloud Practitioner (CLF-C02)" />
+  &nbsp;
+  <img src="./assets/badge-cambly.svg" alt="Cambly English Certificate (B1/B2)" />
 </div>
 
 <br/>

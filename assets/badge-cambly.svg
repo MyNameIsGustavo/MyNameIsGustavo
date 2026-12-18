@@ -1,0 +1,24 @@
+<svg width="306" height="44" viewBox="0 0 306 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #e2e8f0; letter-spacing: 0.15px; }
+      .code { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #FACC15; letter-spacing: 0.4px; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="305" height="43" rx="12" fill="#1a1b27" stroke="#3d3722"/>
+
+  <!-- Cambly chat bubble icon -->
+  <rect x="8" y="8" width="28" height="28" rx="8" fill="#242938" stroke="#333b56"/>
+  <g transform="translate(13, 13)">
+    <path d="M4 2.2h10a2.8 2.8 0 0 1 2.8 2.8v5.2a2.8 2.8 0 0 1-2.8 2.8H8.2l-3.6 3v-3H4a2.8 2.8 0 0 1-2.8-2.8V5a2.8 2.8 0 0 1 2.8-2.8z" stroke="#FACC15" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M5.2 6.3h7.6M5.2 9.1h5" stroke="#e2e8f0" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Label -->
+  <text x="46" y="26.5" class="title">Cambly English Certificate</text>
+
+  <!-- B1/B2 tag -->
+  <rect x="236" y="11" width="58" height="22" rx="11" fill="#2a2716" stroke="#5c5223"/>
+  <text x="265" y="25.8" text-anchor="middle" class="code">B1/B2</text>
+</svg>
