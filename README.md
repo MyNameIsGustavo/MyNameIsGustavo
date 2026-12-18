@@ -38,21 +38,23 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
 
 ## Tech Stack
 
-### Full Stack, Cloud & Tooling
+### Full Stack, Databases & Cloud
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,java,spring,py,mysql,aws,docker,git,githubactions,bootstrap,figma&perline=8&theme=dark" alt="Tech Stack Icons" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,java,spring&theme=dark" alt="Languages and Frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=py,aws,docker,git,githubactions&theme=dark" alt="Python, Cloud and DevOps" />
+  &nbsp;
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle SQL" title="Oracle SQL" />
+  &nbsp;
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" />
 </div>
 
-### ERP, Data & Applied AI
+### ERP & Applied AI
 <div align="center">
   <img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP" />
   <img src="https://img.shields.io/badge/TOTVS_Protheus-0089A7?style=for-the-badge&logoColor=white" alt="TOTVS Protheus" />
   <img src="https://img.shields.io/badge/ADVPL-1E293B?style=for-the-badge&logoColor=00bfbf" alt="ADVPL" />
   <img src="https://img.shields.io/badge/TOTVS_Logix_%26_RM-006B8F?style=for-the-badge&logoColor=white" alt="TOTVS Logix and RM" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-  <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle DB" />
   <br/>
   <img src="https://img.shields.io/badge/LLMs_%26_RAG-0F172A?style=for-the-badge&logo=openai&logoColor=00bfbf" alt="LLMs and RAG" />
   <img src="https://img.shields.io/badge/AI_Agents_%26_Tool_Calling-1E293B?style=for-the-badge&logoColor=00bfbf" alt="AI Agents" />
