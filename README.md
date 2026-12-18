@@ -29,22 +29,12 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
 
 > *"Here’s to the crazy ones, the misfits, the rebels, the troublemakers... because the ones who are crazy enough to think that they can change the world, are the ones who do."* — Apple, 1997
 
----
-
 ## GitHub Analytics
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=MyNameIsGustavo&show_icons=true&theme=tokyonight&hide_border=true&title_color=00bfbf&icon_color=00bfbf" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MyNameIsGustavo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=00bfbf" alt="Top Languages" />
 </div>
-
-<br/>
-
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=MyNameIsGustavo&theme=tokyonight&hide_border=true&ring=00bfbf&fire=00bfbf&currStreakLabel=00bfbf" alt="GitHub Streak" />
-</div>
-
----
 
 ## Tech Stack
 
@@ -71,15 +61,11 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
   <img src="https://img.shields.io/badge/React_Native_%26_Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="React Native and Expo" />
 </div>
 
----
-
 ## Highlights
 
 - **Applied AI for Enterprise ERP:** Built a local LLM (`Ollama`) tool-calling app to map natural-language questions to ERP database views, plus a RAG-based assistant for internal IT procedures.
 - **Full Stack & ERP Integrations:** Engineered an end-to-end inventory, load assembly, and shipping platform integrated with TOTVS Protheus (`ADVPL`, `React`, `TypeScript`, `Node.js`, `SQL Server`) and led Oracle-to-SQL Server migrations.
 - **Graduate AI Research (UNICAMP):** Co-developed *When Documents Lie*, studying knowledge poisoning in legal RAG systems and building a forensic auditor to detect compromised responses.
-
----
 
 ## Education & Certification
 
