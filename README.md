@@ -48,7 +48,7 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
 
 ### ERP & Applied AI
 <div align="center">
-  <img src="./assets/erp-ai.svg" alt="Enterprise ERP and Applied AI" />
+  <img src="./assets/erp-ai-v2.svg" alt="Enterprise ERP and Applied AI" />
 </div>
 
 ## Highlights
