@@ -44,9 +44,9 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
   <br/>
   <img src="https://skillicons.dev/icons?i=py,aws,docker,git,githubactions&theme=dark" alt="Python, Cloud and DevOps" />
   &nbsp;
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle SQL" title="Oracle SQL" />
+  <img height="48" src="./assets/oracle.svg" alt="Oracle SQL" title="Oracle SQL" />
   &nbsp;
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" />
+  <img height="48" src="./assets/mssql.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" />
 </div>
 
 ### ERP & Applied AI
