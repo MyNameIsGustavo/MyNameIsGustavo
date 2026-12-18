@@ -1,0 +1,6 @@
+<svg width="114" height="36" viewBox="0 0 114 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #e2e8f0; letter-spacing: 0.2px; }</style></defs>
+  <rect x="0.5" y="0.5" width="113" height="35" rx="17.5" fill="#1a1b27" stroke="#294852"/>
+  <g transform="translate(15, 10)"><circle cx="8" cy="8" r="6.5" stroke="#00bfbf" stroke-width="1.5"/><ellipse cx="8" cy="8" rx="3" ry="6.5" stroke="#00bfbf" stroke-width="1.3"/><line x1="1.8" y1="8" x2="14.2" y2="8" stroke="#00bfbf" stroke-width="1.3"/></g>
+  <text x="40" y="22.5" class="label">Portfolio</text>
+</svg>

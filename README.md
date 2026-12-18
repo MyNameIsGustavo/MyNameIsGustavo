@@ -8,16 +8,19 @@
 
 <div align="center">
   <a href="https://mynameisgustavo.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=00bfbf" alt="Portfolio" />
+    <img src="./assets/btn-portfolio.svg" alt="Portfolio" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/gustavorochamaia/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="https://www.youtube.com/@GustavoRochaMaia">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+    <img src="./assets/btn-youtube.svg" alt="YouTube" />
   </a>
+  &nbsp;
   <a href="mailto:gustavo.professional.contact@gmail.com">
-    <img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="./assets/btn-email.svg" alt="Email" />
   </a>
 </div>
 

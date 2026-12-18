@@ -1,0 +1,6 @@
+<svg width="112" height="36" viewBox="0 0 112 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #e2e8f0; letter-spacing: 0.2px; }</style></defs>
+  <rect x="0.5" y="0.5" width="111" height="35" rx="17.5" fill="#1a1b27" stroke="#293b56"/>
+  <g transform="translate(15, 10)"><rect x="1" y="1" width="14" height="14" rx="3" fill="#0A66C2"/><circle cx="4.8" cy="5" r="1.05" fill="#ffffff"/><rect x="3.9" y="7" width="1.8" height="5.2" rx="0.4" fill="#ffffff"/><path d="M7.3 7h1.7v.8c.4-.6 1.1-1 2-1 1.5 0 2.3 1 2.3 2.7v2.7h-1.8V9.8c0-.8-.3-1.3-1-1.3-.7 0-1.4.5-1.4 1.4v2.3H7.3V7z" fill="#ffffff"/></g>
+  <text x="40" y="22.5" class="label">LinkedIn</text>
+</svg>
