@@ -60,7 +60,7 @@ Systems Analyst based in **Sorocaba, SP (Brazil)**, focused on **Full Stack Engi
 ## Education & Certification
 
 <div align="left">
-  <img src="https://img.shields.io/badge/AWS_Certified_Cloud_Practitioner_(CLF--C02)-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner" />
+  <img src="./assets/badge-aws.svg" alt="AWS Certified Cloud Practitioner (CLF-C02)" />
 </div>
 
 <br/>
