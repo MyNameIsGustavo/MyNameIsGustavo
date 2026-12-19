@@ -1,13 +1,13 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00bfbf&height=130&section=header"/>
 
 <div align="center">
-  <a href="https://mynameisgustavo.github.io/">
+  <a href="https://gustavorocha.dev/">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=00BFBF&center=true&vCenter=true&width=900&lines=Hey%2C+I'm+Gustavo+Rocha+Maia;Systems+Analyst+%7C+Full+Stack%2C+ERP+%26+Applied+AI;ERP+SAP+%40+Uppertools+%7C+TOTVS+Protheus+%26+Logix;AWS+Certified+%7C+UNICAMP+%C2%B7+ISEP+%C2%B7+FIAP+%C2%B7+FATEC" alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://mynameisgustavo.github.io/">
+  <a href="https://gustavorocha.dev/">
     <img src="./assets/btn-portfolio.svg" alt="Portfolio" />
   </a>
   &nbsp;
